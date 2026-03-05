@@ -1,22 +1,41 @@
-### GitHub API Discovery
+### GitPulse: API Discovery Exploration
 
 @baseUrl = https://api.github.com
 @owner = google
 @repo = flan
-@username = fatihkarahan
+@token = {{ $processEnv GITHUB_TOKEN }}
 
-# Get Repository
+# 1. Get Core Repository Stats (Vital Signs)
 GET {{baseUrl}}/repos/{{owner}}/{{repo}}
 Accept: application/vnd.github.v3+json
+Authorization: Bearer {{token}}
 
 ###
 
-# Get User Profile
-GET {{baseUrl}}/users/{{username}}
+# 2. Get Participation Stats (The Heartbeat)
+# Returns 52 weeks of commit counts
+GET {{baseUrl}}/repos/{{owner}}/{{repo}/stats/participation
 Accept: application/vnd.github.v3+json
+Authorization: Bearer {{token}}
 
 ###
 
-# List Repository Languages
-GET {{baseUrl}}/repos/{{owner}}/{{repo}}/languages
+# 3. Get Stargazer Trends (Growth)
+# Note the custom media type to get 'starred_at' timestamps
+GET {{baseUrl}}/repos/{{owner}}/{{repo}/stargazers?per_page=100
+Accept: application/vnd.github.star+json
+Authorization: Bearer {{token}}
+
+###
+
+# 4. Get Community Health Score
+GET {{baseUrl}}/repos/{{owner}}/{{repo}/community/profile
 Accept: application/vnd.github.v3+json
+Authorization: Bearer {{token}}
+
+###
+
+# 5. Check Current Rate Limit Status
+GET {{baseUrl}}/rate_limit
+Accept: application/vnd.github.v3+json
+Authorization: Bearer {{token}}
