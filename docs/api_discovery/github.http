@@ -1,1 +1,22 @@
-### GitHub API Discovery\n\n@baseUrl = https://api.github.com\n@owner = google\n@repo = flan\n@username = fatihkarahan\n\n# Get Repository\nGET {{baseUrl}}/repos/{{owner}}/{{repo}}\nAccept: application/vnd.github.v3+json\n\n###\n\n# Get User Profile\nGET {{baseUrl}}/users/{{username}}\nAccept: application/vnd.github.v3+json\n\n###\n\n# List Repository Languages\nGET {{baseUrl}}/repos/{{owner}}/{{repo}}/languages\nAccept: application/vnd.github.v3+json
+### GitHub API Discovery
+
+@baseUrl = https://api.github.com
+@owner = google
+@repo = flan
+@username = fatihkarahan
+
+# Get Repository
+GET {{baseUrl}}/repos/{{owner}}/{{repo}}
+Accept: application/vnd.github.v3+json
+
+###
+
+# Get User Profile
+GET {{baseUrl}}/users/{{username}}
+Accept: application/vnd.github.v3+json
+
+###
+
+# List Repository Languages
+GET {{baseUrl}}/repos/{{owner}}/{{repo}}/languages
+Accept: application/vnd.github.v3+json
