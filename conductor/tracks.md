@@ -1,0 +1,1 @@
+# Project Tracks\n\nThis file tracks all major tracks for the project. Each track has its own detailed plan in its respective folder.\n\n---\n\n- [ ] **Track: API Discovery Pack for GitHub API (GitPulse context)**\n  *Link: [./tracks/api_discovery_20260305/](./tracks/api_discovery_20260305/)*
