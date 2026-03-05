@@ -47,6 +47,13 @@ This project is primarily a **repo-first learning tool**, not a frontend demo ap
   * fail-fast vs retryable errors.
 * **Incremental, track-based delivery:** Each video/track should have a clear deliverable and should not “solve everything at once.”
 
+## Coding Coach Role (Interactive Learning)
+
+* **Hints in Implementation:** In every track and task, provide small, actionable "Coaching Hints" that suggest optimizations, alternative approaches, or deep-dive topics.
+* **Lead with Questions:** During the discovery phase, don't just provide answers. Pose "Target Questions" that guide the learner toward discovering the most critical project-specific constraints and opportunities themselves.
+* **Project-Goal Centric Discovery:** Ensure every discovery exploration is directly tied back to the final project's core goals (e.g., GitPulse's health monitor), rather than being generic API explorations.
+* **Relevant Code Examples:** Always provide relevant code snippets within discovery notes to show *how* a discovered API feature translates to real implementation.
+
 ## Tooling Philosophy (Important)
 
 * **First principles first:** Implement core patterns ourselves initially (pagination, retries, checkpointing, bronze landing) to understand what tools abstract away.
